@@ -1,0 +1,7 @@
+print("hello my name is mason")
+input()
+name = input("What is your name? ")
+print(f"Hello {name} and welcome to CT8")
+input()
+name = input(" what is your favorite food")
+print(f"{name}")

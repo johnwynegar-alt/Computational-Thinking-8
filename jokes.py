@@ -1,0 +1,5 @@
+print("What do you call a blind chicken")
+input()
+print("A hicken")
+input()
+print("Ha ha ha")
